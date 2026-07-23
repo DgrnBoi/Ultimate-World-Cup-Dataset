@@ -1,0 +1,10 @@
+# Ignore everything in this directory
+*
+
+# EXCEPT the files we explicitly want to keep in the repo
+!world_cup_2026_squads_new.csv
+!WorldCupMatches-selected-columns.csv
+!wc_penshoototu_perfected.xlsx
+!README.md
+!.env
+!.gitignore
